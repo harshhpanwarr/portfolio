@@ -1,4 +1,3 @@
-/* Core Reset & Ultra-Dark Aesthetic variables */
 :root {
   --bg-dark-pure: #08080A;
   --bg-card-dark: #121216;
@@ -167,7 +166,7 @@ body {
   padding-left: 12px;
 }
 
-/* Fixed Grid System - No Big Cards */
+/* Fixed Grid System */
 .project-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(300px, 1100px));
